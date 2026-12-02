@@ -83,7 +83,7 @@
 
 - A2：公众号《我发布了一个微信小游戏「蚂蚁搬画」，从网页搬进微信，审核改了两轮》（2026-10-22）
 - A4：《我把小时候看蚂蚁搬家做成了游戏，上广告五天赚了 27 块 3 毛 5》（2026-10-30），https://x.com/benshandebiao/status/2115977189057548375
-- A6：《我一个人用 Claude Code 做微信小游戏，从注册到开广告赚钱：七步讲清楚》（2026-11-14），https://x.com/benshandebiao/status/2121442979999297863
+- A6：《我用 Claude Code 做微信小游戏，从注册到开广告赚钱：要不要公司、备案、版号、花多少钱，七步讲清楚》（2026-11-14），https://x.com/benshandebiao/status/2121442979999297863
 - A7：《一周广告赚了 1.6 万：评论区问得最多的问题，一次讲清楚》（2026-11-21），https://x.com/benshandebiao/status/2124087461316005899
 - T1：X 帖子（2026-10-15），https://x.com/benshandebiao/status/2110706870059176274
 - T3：X 帖子（2026-10-26），https://x.com/benshandebiao/status/2114573341625651498
