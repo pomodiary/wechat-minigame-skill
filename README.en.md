@@ -4,7 +4,16 @@
 
 A solo developer's real experience shipping WeChat mini games ("蚂蚁搬画" / Crumb Colony and "乡土游戏馆" / Folk Games Hall), built with Claude Code under a personal (non-company) account. Ad revenue went from ¥3.65 on day one to about ¥16,000 a week a month later.
 
-The skill collects what he wrote in articles and X posts, organized by topic, with a source link on every point:
+The author posted the whole journey on X. The how-to thread ("from registration to ad revenue") has over 700,000 views, the follow-up on the most-asked questions has 200,000, and the two together drew over 200 replies (as of 2026-12-02). Most of the questions were concrete, for example:
+
+- How long does ICP filing (备案) take?
+- Can the game go live before the filing is approved?
+- I ran out of email addresses for registering mini programs. What now?
+- How many mini games can one person register?
+- Are WeChat verification (认证) and ICP filing the same thing?
+- After signing the single-player declaration, does each update need a new filing?
+
+This skill collects those answers by topic, with a source link on every point:
 
 - eligibility: company or not, game license (版号), software copyright (软著), ICP filing (备案), verification fee
 - review: required materials, screenshots, the two rejections and how they were fixed
