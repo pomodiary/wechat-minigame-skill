@@ -1,0 +1,11 @@
+{
+  "name": "wechat-minigame",
+  "displayName": "微信小游戏实战经验",
+  "description": "一位独立开发者做微信小游戏的真实经验：注册备案、审核被拒、流量主和广告收入、排行榜、关卡设计、流量和留存，每条都带原文出处。",
+  "version": "0.1.0",
+  "author": { "name": "本山德彪", "url": "https://x.com/benshandebiao" },
+  "homepage": "https://ants.pomodiary.com",
+  "repository": "https://github.com/pomodiary/wechat-minigame-skill",
+  "license": "CC-BY-4.0",
+  "keywords": ["wechat", "minigame", "mini-program", "微信小游戏", "小程序", "流量主", "备案", "排行榜"]
+}

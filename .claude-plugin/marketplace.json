@@ -1,0 +1,11 @@
+{
+  "name": "wechat-minigame",
+  "owner": { "name": "本山德彪", "url": "https://x.com/benshandebiao" },
+  "plugins": [
+    {
+      "name": "wechat-minigame",
+      "source": "./",
+      "description": "微信小游戏实战经验：备案、审核、流量主、广告收入、排行榜、关卡设计、流量，每条带出处。"
+    }
+  ]
+}
