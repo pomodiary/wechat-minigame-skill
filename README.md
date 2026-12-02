@@ -77,6 +77,13 @@ tests/                              # 自测题和结果
 
 ## 我的项目
 
+<table>
+  <tr>
+    <td align="center"><img src="assets/qr-ants.png" width="160" alt="蚂蚁搬画 小程序码"><br>蚂蚁搬画<br>微信扫码即玩</td>
+    <td align="center"><img src="assets/qr-xiangtu.png" width="160" alt="乡土游戏馆 小程序码"><br>乡土游戏馆<br>微信扫码即玩</td>
+  </tr>
+</table>
+
 - 蚂蚁搬画：微信里搜「蚂蚁搬画」，网页版 https://ants.pomodiary.com
 - 乡土游戏馆：微信里搜「乡土游戏馆」，网页版 https://youxi.pomodiary.com
 - X：[@benshandebiao](https://x.com/benshandebiao)，每天更新小游戏的进展

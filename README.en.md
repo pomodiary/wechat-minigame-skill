@@ -31,6 +31,17 @@ npx skills add pomodiary/wechat-minigame-skill
 
 Or copy `skills/wechat-minigame/` into your agent's skills folder. It is Markdown only: no network access, no API key.
 
+## The games
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/qr-ants.png" width="160" alt="蚂蚁搬画 小程序码"><br>蚂蚁搬画 (Crumb Colony)<br>Scan with WeChat to play</td>
+    <td align="center"><img src="assets/qr-xiangtu.png" width="160" alt="乡土游戏馆 小程序码"><br>乡土游戏馆 (Folk Games Hall)<br>Scan with WeChat to play</td>
+  </tr>
+</table>
+
+Web versions: https://ants.pomodiary.com and https://youxi.pomodiary.com. Progress updates on X: [@benshandebiao](https://x.com/benshandebiao).
+
 ## Notes
 
 Platform rules change. Everything here reflects October–November 2026; check the WeChat admin console for current requirements. This is one developer's experience, not official documentation or legal/tax advice.
