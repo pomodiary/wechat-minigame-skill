@@ -73,15 +73,15 @@ npx skills add pomodiary/wechat-minigame-skill
 
 | 章节 | 讲了什么 |
 |---|---|
-| [01 能不能做、注册和准备](skills/wechat-minigame/references/01-start-and-register.md) | 个人身份就能做，不用开公司，不用版号和软著，认证一年 30 元 · 纯单机的游戏，备案没走完也能先上线 · 管理员名额用完了：服务号快速注册再换绑 · 注册邮箱不够用：Cloudflare 全部转发 |
-| [02 提审、被拒和发版](skills/wechat-minigame/references/02-review-and-release.md) | 被拒的两次：界面里有英文、首页名字不规整，以及怎么改 · 审核截图要在微信里截，带上胶囊按钮 · 备案表和审核截图交给 Claude Code |
-| [03 变现：流量主和真实收入](skills/wechat-minigame/references/03-monetization.md) | 开广告第一天 3.65 元，第 20–26 天这一周 16,090 元，逐日数字都在 · 激励视频占收入的 90.6%，插屏一天 21.84 元，「基本当它没用」 · 道具开局只给 1 个，送得越多，激励视频越没人看 |
-| [04 排行榜、游戏圈和分享](skills/wechat-minigame/references/04-social-leaderboard.md) | 好友榜和群排行不用自己的服务器 · 真机报错 1026、榜上一排「好友」，这两个坑怎么来的 · 分组榜：30 人一组，每周升组降组 |
-| [05 玩法、难度和 AI 分工](skills/wechat-minigame/references/05-game-design-and-ai.md) | 代码全交给 Claude Code，让「机器人玩家」把每关打一遍测难度 · 每关写下「顿悟点」，难度做成波浪 · 人机对手分四档，调电脑比做画面还费时间 |
-| [06 技术和数据埋点](skills/wechat-minigame/references/06-tech-and-data.md) | 中文字体只截用到的几百个字，整包 800KB 左右（上限 4MB） · We分析免费版每天只收 5,000 条，算出来的通关率不能用 · 先做网页版，自己的数据库没有额度限制 |
-| [07 流量、留存和投流](skills/wechat-minigame/references/07-growth.md) | 有一周 57% 的收入来自搜索 · 新游种子只有一次：用户涨了 10 倍，收入只涨了 2 倍，什么时候开最好 · 收入为什么从一天 3016 元回落 |
-| [08 踩坑清单](skills/wechat-minigame/references/08-pitfalls-checklist.md) | 22 个坑，每个都写了怎么避开 · 上线前的检查清单 |
-| [09 项目档案](skills/wechat-minigame/references/09-projects.md) | 「蚂蚁搬画」从网页版 100 关到 380 关的时间线 · 「乡土游戏馆」的 8 款民间棋 |
+| [01 能不能做、注册和准备](skills/wechat-minigame/references/01-start-and-register.md) | • 个人身份就能做，不用开公司，不用版号和软著，认证一年 30 元<br>• 纯单机的游戏，备案没走完也能先上线<br>• 管理员名额用完了：服务号快速注册再换绑<br>• 注册邮箱不够用：Cloudflare 全部转发 |
+| [02 提审、被拒和发版](skills/wechat-minigame/references/02-review-and-release.md) | • 被拒的两次：界面里有英文、首页名字不规整，以及怎么改<br>• 审核截图要在微信里截，带上胶囊按钮<br>• 备案表和审核截图交给 Claude Code |
+| [03 变现：流量主和真实收入](skills/wechat-minigame/references/03-monetization.md) | • 开广告第一天 3.65 元，第 20–26 天这一周 16,090 元，逐日数字都在<br>• 激励视频占收入的 90.6%，插屏一天 21.84 元，「基本当它没用」<br>• 道具开局只给 1 个，送得越多，激励视频越没人看 |
+| [04 排行榜、游戏圈和分享](skills/wechat-minigame/references/04-social-leaderboard.md) | • 好友榜和群排行不用自己的服务器<br>• 真机报错 1026、榜上一排「好友」，这两个坑怎么来的<br>• 分组榜：30 人一组，每周升组降组 |
+| [05 玩法、难度和 AI 分工](skills/wechat-minigame/references/05-game-design-and-ai.md) | • 代码全交给 Claude Code，让「机器人玩家」把每关打一遍测难度<br>• 每关写下「顿悟点」，难度做成波浪<br>• 人机对手分四档，调电脑比做画面还费时间 |
+| [06 技术和数据埋点](skills/wechat-minigame/references/06-tech-and-data.md) | • 中文字体只截用到的几百个字，整包 800KB 左右（上限 4MB）<br>• We分析免费版每天只收 5,000 条，算出来的通关率不能用<br>• 先做网页版，自己的数据库没有额度限制 |
+| [07 流量、留存和投流](skills/wechat-minigame/references/07-growth.md) | • 有一周 57% 的收入来自搜索<br>• 新游种子只有一次：用户涨了 10 倍，收入只涨了 2 倍，什么时候开最好<br>• 收入为什么从一天 3016 元回落 |
+| [08 踩坑清单](skills/wechat-minigame/references/08-pitfalls-checklist.md) | • 22 个坑，每个都写了怎么避开<br>• 上线前的检查清单 |
+| [09 项目档案](skills/wechat-minigame/references/09-projects.md) | • 「蚂蚁搬画」从网页版 100 关到 380 关的时间线<br>• 「乡土游戏馆」的 8 款民间棋 |
 
 <details>
 <summary>文件结构</summary>
