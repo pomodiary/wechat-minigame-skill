@@ -2,7 +2,12 @@
 
 An [Agent Skill](https://agentskills.io) · [中文](README.md) · [CC BY 4.0](LICENSE)
 
-I made a WeChat mini game, "蚂蚁搬画" (Crumb Colony), as an individual, with the code written by Claude Code. It went live on 2026-10-23. I posted the whole process on X ([@benshandebiao](https://x.com/benshandebiao)): registration, ICP filing, review, ads, leaderboards, analytics. The two long posts drew over 200 replies, mostly concrete questions.
+I made a WeChat mini game, "蚂蚁搬画" (Crumb Colony), as an individual, with the code written by Claude Code. It went live on 2026-10-23. I posted the whole process on X ([@benshandebiao](https://x.com/benshandebiao)), including two long posts (in Chinese):
+
+- ["我一个人用 Claude Code 做微信小游戏，从注册到开广告赚钱：七步讲清楚"](https://x.com/benshandebiao/status/2121442979999297863) (2026-11-14), the step-by-step from registration, ICP filing and review to ad revenue. Over 700,000 views.
+- ["一周广告赚了 1.6 万：评论区问得最多的问题，一次讲清楚"](https://x.com/benshandebiao/status/2124087461316005899) (2026-11-21), answers to the most-asked questions: verification vs. filing, leaderboards, analytics, why revenue fell. 200,000 views.
+
+View counts as of 2026-12-02. The two posts drew over 200 replies, mostly concrete questions.
 
 This repo organizes those posts by topic as a skill. Once installed, ask your AI assistant about WeChat mini games and it answers from these notes, with a link to the original post for each point. Where the notes say nothing, it says so.
 
