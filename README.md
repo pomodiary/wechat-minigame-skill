@@ -79,8 +79,7 @@ tests/                              # 自测题和结果
 
 <img src="assets/qr-card-ants.jpg" width="100%" alt="蚂蚁搬画 小程序码卡片">
 
-<img src="assets/qr-xiangtu.png" width="160" alt="乡土游戏馆 小程序码"><br>
-乡土游戏馆：微信扫码即玩
+<img src="assets/qr-card-xiangtu.png" width="100%" alt="乡土游戏馆 小程序码卡片">
 
 - 蚂蚁搬画：微信里搜「蚂蚁搬画」，网页版 https://ants.pomodiary.com
 - 乡土游戏馆：微信里搜「乡土游戏馆」，网页版 https://youxi.pomodiary.com

@@ -35,8 +35,7 @@ Or copy `skills/wechat-minigame/` into your agent's skills folder. It is Markdow
 
 <img src="assets/qr-card-ants.jpg" width="100%" alt="蚂蚁搬画 (Crumb Colony) mini game card">
 
-<img src="assets/qr-xiangtu.png" width="160" alt="乡土游戏馆 mini game code"><br>
-乡土游戏馆 (Folk Games Hall): Scan with WeChat to play
+<img src="assets/qr-card-xiangtu.png" width="100%" alt="乡土游戏馆 (Folk Games Hall) mini game card">
 
 Web versions: https://ants.pomodiary.com and https://youxi.pomodiary.com. Progress updates on X: [@benshandebiao](https://x.com/benshandebiao).
 
