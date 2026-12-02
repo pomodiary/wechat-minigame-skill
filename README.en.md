@@ -33,12 +33,10 @@ Or copy `skills/wechat-minigame/` into your agent's skills folder. It is Markdow
 
 ## The games
 
-<table>
-  <tr>
-    <td align="center"><img src="assets/qr-ants.png" width="160" alt="蚂蚁搬画 小程序码"><br>蚂蚁搬画 (Crumb Colony)<br>Scan with WeChat to play</td>
-    <td align="center"><img src="assets/qr-xiangtu.png" width="160" alt="乡土游戏馆 小程序码"><br>乡土游戏馆 (Folk Games Hall)<br>Scan with WeChat to play</td>
-  </tr>
-</table>
+<img src="assets/qr-card-ants.jpg" width="100%" alt="蚂蚁搬画 (Crumb Colony) mini game card">
+
+<img src="assets/qr-xiangtu.png" width="160" alt="乡土游戏馆 mini game code"><br>
+乡土游戏馆 (Folk Games Hall): Scan with WeChat to play
 
 Web versions: https://ants.pomodiary.com and https://youxi.pomodiary.com. Progress updates on X: [@benshandebiao](https://x.com/benshandebiao).
 
