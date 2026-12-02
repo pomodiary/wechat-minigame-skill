@@ -1,4 +1,4 @@
-<img src="assets/hero.png" width="100%" alt="Day 1 ad revenue ¥3.65; days 20–26 ad revenue ¥16,090">
+<img src="assets/hero.jpg" width="100%" alt="Day 1 ad revenue ¥3.65; days 20–26 ad revenue ¥16,090">
 
 # A solo dev's WeChat mini game playbook, as an Agent Skill
 
@@ -67,7 +67,21 @@ Excerpts from answers recorded the same day the same way, translated from Chines
 >
 > Sources: [article, 2026-11-14](https://x.com/benshandebiao/status/2121442979999297863), [post, 2026-11-30](https://x.com/benshandebiao/status/2127323590572069043)
 
-It also covers: company or not, game license (版号), software copyright (软著), verification (认证) vs. filing, how many mini games one person can register, running out of email addresses, review materials and rejections, the ad-revenue program (流量主), friend leaderboards and the open data context, grouped weekly leagues, analytics and the WeAnalysis free tier, and why revenue dropped.
+## What's inside
+
+Nine chapters. Every point cites its source and every number is dated. Chapter files are in Chinese.
+
+| Chapter | Highlights |
+|---|---|
+| [01 Eligibility and registration](skills/wechat-minigame/references/01-start-and-register.md) | An individual can do it: no company, no game license, no software copyright; verification is ¥30 a year · A single-player game can go live before ICP filing finishes · Out of admin slots: fast-register via a company service account, then rebind the admin · Out of email addresses: Cloudflare catch-all forwarding |
+| [02 Review and release](skills/wechat-minigame/references/02-review-and-release.md) | The two rejections (English text in the UI, an untidy game title) and the fixes · Review screenshots must be taken inside WeChat, capsule button visible · Let Claude Code fill in the filing forms and take the screenshots |
+| [03 Monetization and real revenue](skills/wechat-minigame/references/03-monetization.md) | ¥3.65 on day one, ¥16,090 in days 20–26, with daily figures · Rewarded video was 90.6% of revenue; interstitials made ¥21.84 in a day ("basically useless") · One power-up of each kind at the start: the more you give away, the fewer videos get watched |
+| [04 Leaderboards, game club, sharing](skills/wechat-minigame/references/04-social-leaderboard.md) | Friend and group leaderboards need no server of your own · Where error 1026 and a board full of "好友" came from · Grouped leagues: about 30 per group, weekly promotion and relegation |
+| [05 Game design and working with AI](skills/wechat-minigame/references/05-game-design-and-ai.md) | All code by Claude Code, with "bot players" that play every level to measure difficulty · Write down each level's "aha" moment; make difficulty come in waves · Four AI opponent levels; tuning them took longer than the graphics |
+| [06 Tech and analytics](skills/wechat-minigame/references/06-tech-and-data.md) | Subset the Chinese font to the few hundred characters used: about 800KB total (limit 4MB) · WeAnalysis free tier keeps only 5,000 events a day, so clear rates were unusable · Build a web version first: your own database has no quota |
+| [07 Traffic, retention, paid ads](skills/wechat-minigame/references/07-growth.md) | One week, 57% of revenue came from search · New-game seeding happens once: users ×10, revenue only ×2, so time it well · Why revenue fell back from ¥3,016 a day |
+| [08 Pitfalls](skills/wechat-minigame/references/08-pitfalls-checklist.md) | 22 pitfalls, each with how to avoid it · Pre-launch checklist |
+| [09 Projects](skills/wechat-minigame/references/09-projects.md) | Crumb Colony's timeline from 100 to 380 levels · The 8 folk board games in Folk Games Hall |
 
 <details>
 <summary>Files</summary>
@@ -94,7 +108,7 @@ tests/                              # self-test questions and results
 
 ## Notes
 
-Platform rules change. Everything here reflects October–November 2026; check the WeChat admin console for current requirements. This is one developer's experience, not official documentation or legal/tax advice. Revenue figures are from one game and don't predict what another game will earn.
+Platform rules change. Everything here reflects October–November 2026; check the WeChat admin console for current requirements. This is one developer's experience, not official documentation or legal/tax advice. Revenue figures are from one game and don't predict what another game will earn. Self-test: 10 of 10 questions answered correctly with sources ([tests/results.md](tests/results.md), in Chinese).
 
 ## The games
 
